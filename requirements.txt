@@ -1,0 +1,22 @@
+# Backtesting Momentum con Execution Risk
+# Dependencias del proyecto
+# Instalar con: pip install -r requirements.txt
+
+# Datos financieros
+yfinance>=0.2.36
+pandas>=2.1.0
+numpy>=1.26.0
+
+# Almacenamiento eficiente
+pyarrow>=14.0.0       # para leer/escribir .parquet
+
+# Visualización
+matplotlib>=3.8.0
+
+# Web scraping (lista S&P 500 desde Wikipedia)
+lxml>=4.9.0           # parser HTML para pd.read_html()
+html5lib>=1.1         # parser alternativo para pd.read_html()
+
+# Utilidades
+requests>=2.31.0
+tqdm>=4.66.0          # barras de progreso en descargas
